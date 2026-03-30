@@ -1,0 +1,40 @@
+/* TasteCraft Café Theme */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #6737a5;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(188, 207, 19, 0.326) !important;
+}
+
+.navbar .nav-link {
+  color: #370202ca !important;
+  margin-left: 15px;
+}
+
+.navbar .nav-link:hover {
+  color: #074dff0e !important;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+  height: 90vh;
+}
+
+/* Contact Section */
+.contact-section {
+  background: #4762754f;
+}
+
+/* Footer */
+.footer {
+  font-size: 14px;
+}
+
+/* Menu & Booking */
+.card {
+  border-radius: 15px;
+}

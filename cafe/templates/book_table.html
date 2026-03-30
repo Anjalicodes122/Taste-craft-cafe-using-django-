@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="booking-section py-5">
+  <div class="container">
+
+```
+<h2 class="text-center mb-4">Book a Table</h2>
+
+<div class="row justify-content-center">
+  <div class="col-md-6">
+
+    <form method="POST" style="background:#fff; padding:20px; border-radius:10px;">
+      {% csrf_token %}
+
+      <!-- Name -->
+      <div class="mb-3">
+        <label>Name</label>
+        <input type="text" name="name" class="form-control" required>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label>Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+
+      <!-- Date -->
+      <div class="mb-3">
+        <label>Date</label>
+        <input type="date" name="date" class="form-control" required>
+      </div>
+
+      <!-- Time -->
+      <div class="mb-3">
+        <label>Time</label>
+        <input type="time" name="time" class="form-control" required>
+      </div>
+
+      <!-- Guests -->
+      <div class="mb-3">
+        <label>Guests</label>
+        <input type="number" name="guests" class="form-control" required>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-warning w-100">
+        Book Table
+      </button>
+
+    </form>
+
+  </div>
+</div>
+```
+
+  </div>
+</section>
+{% endblock %}
